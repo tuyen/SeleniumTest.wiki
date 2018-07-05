@@ -1,10 +1,10 @@
 # Welcome to the SeleniumTest wiki!
 #### Table of contents
-[What is SeleniumTest?](#what_is_seleniumtest)  
-[Benefit of this tool?](#benefit_of_this_tool)  
-[How does it work?](#how_does_it_work)  
-[How to work with this tool?](#how_to_work_with_this_tool)  
-[How does it work with CI?](#how_does_it_work_with_ci)  
+[What is SeleniumTest?](#what-is-seleniumtest)  
+[Benefit of this tool?](#benefit-of-this-tool)  
+[How does it work?](#how-does-it-work)  
+[How to work with this tool?](#how-to-work-with-this-tool)  
+[How does it work with CI?](#how-does-it-work-with-ci)  
 
 ## What is SeleniumTest?
 SeleniumTest is an automation testing tool based-on Selenium WebDriver. This tool is intend to support for automation testers easy to use Selenium for testing without any line of code.
