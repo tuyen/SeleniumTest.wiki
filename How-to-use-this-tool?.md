@@ -1,12 +1,12 @@
 # Welcome to the SeleniumTest wiki!
 ##### Table of Contents  
-[First step](#first_step)  
-[WorkSpace structure](#WorkSpace_structure)  
-[Test data](#test_data)  
-[Test report](#test_report)  
-[Test script](#test_script)  
-[Test suite](#test_suite)
-[Start your automation testing](#start_your_automation_testing)
+[First step](#first-step)  
+[WorkSpace structure](#WorkSpace-structure)  
+[Test data](#test-data)  
+[Test report](#test-report)  
+[Test script](#test-script)  
+[Test suite](#test-suite)
+[Start your automation testing](#start-your-automation-testing)
 ## First step
 For using this tool, you will follow these steps to initial your test workspace:
 
@@ -15,7 +15,7 @@ For using this tool, you will follow these steps to initial your test workspace:
 - Using your favorite IDE or Maven tool to build project.
 Maven command: `mvn package`
 
-- Go to target folder to get the runnable Jar file and put it into your test workspace (refer to the [WorkSpace structure](#WorkSpace_structure) below).
+- Go to target folder to get the runnable Jar file and put it into your test workspace (refer to the [WorkSpace structure](#WorkSpace-structure) below).
 
 ## WorkSpace structure  
 ![Project Structure](https://github.com/tuyen/SeleniumTest/blob/master/Documentation/project%20structure.png)
@@ -24,13 +24,13 @@ The test workspace structure is as the above image.
 
 1. **Driver** folder: this folder will contain all WebDriver for Chrome or Firefox (Windows or Linux version).
 
-2. **TestData** folder: this folder will contain all test data using for testing. Test data file is in excel format. Each test data is in key-value pair. For detail refer to the [Test data](#test_data) session.
+2. **TestData** folder: this folder will contain all test data using for testing. Test data file is in excel format. Each test data is in key-value pair. For detail refer to the [Test data](#test-data) session.
 
 3. **TestReport** folder: this folder will contain all generated test report each time you run the tool. A folder named as current run date-time will contain the report for this run.
 
-4. **TestScript** folder: this folder will contain all test scripts in excel format. The test script file will be describe in detail in [Test script](#test_script) session.
+4. **TestScript** folder: this folder will contain all test scripts in excel format. The test script file will be describe in detail in [Test script](#test-script) session.
 
-5. **TestSuite** folder: this folder will contain a TestSuite.xlsx file. This file will determine which test script to run. [TestSuite file in detail](#test_suite)
+5. **TestSuite** folder: this folder will contain a TestSuite.xlsx file. This file will determine which test script to run. [TestSuite file in detail](#test-suite)
 
 6. **SeleniumTest.properties** file: this is the default configuration for the tool to run.
 
