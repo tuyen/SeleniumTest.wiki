@@ -8,7 +8,7 @@
 <a name="project_structure"/>
 ## Project structure
 
-
+![Project Structure](SeleniumTest/Documentation/project structure.png)
 
 <a name="test_script"/>
 ## Test script
