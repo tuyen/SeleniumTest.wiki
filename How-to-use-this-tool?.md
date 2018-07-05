@@ -5,7 +5,7 @@
 [Test data](#test-data)  
 [Test report](#test-report)  
 [Test script](#test-script)  
-[Test suite](#test-suite)
+[Test suite](#test-suite)  
 [Start your automation testing](#start-your-automation-testing)
 ## First step
 For using this tool, you will follow these steps to initial your test workspace:
